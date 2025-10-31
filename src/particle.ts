@@ -1,5 +1,7 @@
 import { clamp } from './utils';
 
+export const MIN_PARTICLE_SIZE = 1.2;
+
 export interface ParticleOptions {
   x: number;
   y: number;
@@ -29,7 +31,7 @@ export class Particle {
     this.vx = opts.vx;
     this.vy = opts.vy;
     this.color = opts.color;
-    this.size = opts.size;
+    this.size = Math.max(opts.size, MIN_PARTICLE_SIZE);
     this.alpha = 1;
     this.life = opts.life;
     this.age = 0;

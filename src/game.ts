@@ -196,7 +196,7 @@ export class Game {
     this.fireworks.push(new Firework({ x, y, colors: palette, maxRadius: 50, growDuration }));
 
     // At higher difficulty, occasionally spawn a second simultaneous firework
-    if (Math.random() < d * 0.35) {
+    if (Math.random() < 0) {
       const x2 = this.canvas.width * randomRange(0.1, 0.9);
       const y2 = this.canvas.height * 0.1;
       const palette2 = palette;
